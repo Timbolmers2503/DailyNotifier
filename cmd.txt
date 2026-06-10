@@ -1,0 +1,2 @@
+jar cfm DailyNotifier.jar manifest.txt DailyNotifier.class ears.png // .jar aanmaken
+javac DailyNotifier.java  // DailyNotifier.class aanmaken

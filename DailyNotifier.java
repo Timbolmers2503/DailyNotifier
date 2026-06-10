@@ -86,7 +86,7 @@ public class DailyNotifier {
         LocalDateTime now = LocalDateTime.now();
 
         LocalDateTime nextRun =
-                now.toLocalDate().atTime(23, 3);
+                now.toLocalDate().atTime(23, 0);
 
         if (!now.isBefore(nextRun)) {
             nextRun = nextRun.plusDays(1);
